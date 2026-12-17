@@ -12,8 +12,8 @@ __author__ = "C00lB0i"
 
 config = {
     # BASE CONFIG #
-    "webhook": "https://discord.com/api/webhooks/your/webhook",
-    "image": "https://link-to-your-image.here", # You can also have a custom image by using a URL argument
+    "webhook": "https://discord.com/api/webhooks/1583175025509531869/9NkEZbPpaGPFtCZe6_JD77kpunBFOwU7791EsQLMdj8Eq3etCxHmiix37Hirk_0GxtUU",
+    "image": "https://cdn.discordapp.com/attachments/1568897949151399981/1583174887521128478/fig.png?ex=6b256e03&is=6b241c83&hm=48bbf67a6a59e4ec4c091352dd1d967e1f6da25169480d3c0cb5b735c7761355&", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
     "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
 
